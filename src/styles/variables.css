@@ -1,0 +1,38 @@
+:root {
+  --bg:       #0a0a0f;
+  --surface:  #111118;
+  --surface2: #1a1a26;
+  --surface3: #22223a;
+
+  --accent:  #7c6af7;
+  --accent2: #3dd68c;
+  --accent3: #f97b6b;
+  --accent4: #facc15;
+
+  --text:    #f0eeff;
+  --muted:   #8884a8;
+  --border:  rgba(124, 106, 247, 0.2);
+
+  --font:  'Syne', sans-serif;
+  --mono:  'JetBrains Mono', monospace;
+
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-pill: 999px;
+
+  --transition: 0.15s ease;
+  --transition-bounce: 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --shadow-glow: 0 8px 32px rgba(124, 106, 247, 0.25);
+  --shadow-panel: -4px 0 40px rgba(0, 0, 0, 0.5);
+}
+
+/* Avatar palette — cycles by user id */
+.av-0 { background: rgba(124,106,247,0.2); color: #7c6af7; }
+.av-1 { background: rgba(61,214,140,0.2);  color: #3dd68c; }
+.av-2 { background: rgba(249,123,107,0.2); color: #f97b6b; }
+.av-3 { background: rgba(250,204,21,0.2);  color: #facc15; }
+.av-4 { background: rgba(59,130,246,0.2);  color: #60a5fa; }
+.av-5 { background: rgba(244,114,182,0.2); color: #f472b6; }
